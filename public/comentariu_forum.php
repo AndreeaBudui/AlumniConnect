@@ -38,7 +38,7 @@ $comentarii = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <head>
   <meta charset="UTF-8">
   <title><?= htmlspecialchars($intrebare['titlu']) ?></title>
-  <link rel="stylesheet" href="forum.css">
+  <link rel="stylesheet" href="assets/css/forum.css">
 </head>
 <body>
 
@@ -52,7 +52,7 @@ $comentarii = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <h3>Comentarii</h3>
     <?php foreach ($comentarii as $c): ?>
       <div class="comentariu-box">
-        <img src="<?= $c['poza_profil'] ?: 'assets/images/default-avatar.jpg' ?>" alt="Avatar" class="comentariu-avatar">
+        <img src="<?= $c['poza_profil'] ?: 'assets/images/default-avatar.svg' ?>" alt="Avatar" class="comentariu-avatar">
         <div class="comentariu-content">
           <strong><?= htmlspecialchars($c['nume']) ?></strong>
           <p><?= nl2br(htmlspecialchars($c['continutComentariu'])) ?></p>

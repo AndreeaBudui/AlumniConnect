@@ -72,7 +72,7 @@ flowchart TD
 
 2. Create a PostgreSQL database and import `database/LicentaMea.sql`.
 
-3. Configure the database connection in `bazaDeDate.php` using your local credentials.
+3. Configure the database connection in `config/bazaDeDate.php` using your local credentials.
 
 4. Move the project into the `htdocs` directory of XAMPP.
 
@@ -81,8 +81,21 @@ flowchart TD
 6. Open the application in your browser:
 
    ```text
-   http://localhost/AlumniConnect/
+   http://localhost/AlumniConnect/public/
    ```
+
+## Project Structure
+
+```text
+AlumniConnect/
+├── public/       Web pages, PHP endpoints and browser assets
+│   └── assets/images/
+├── config/       Database connection configuration
+├── database/     PostgreSQL schema
+└── README.md
+```
+
+For deployment, configure the web server document root to `public/`.
 
 ## 🧪 Software Quality
 
