@@ -56,7 +56,7 @@ function safe_value($array, $key) {
 <head>
   <meta charset="UTF-8">
   <title>Profilul meu | AlumniConnect</title>
-  <link rel="stylesheet" href="profil.css">
+  <link rel="stylesheet" href="assets/css/profil.css">
 </head>
 <body>
 <section class="inregistrare-section">
@@ -67,7 +67,7 @@ function safe_value($array, $key) {
     <form action="salveaza_profil.php" method="POST" enctype="multipart/form-data" class="formular-inregistrare">
 
       <div class="profil-avatar">
-        <img src="<?= $utilizator['poza_profil'] ? htmlspecialchars($utilizator['poza_profil']) : 'assets/images/default-avatar.jpg' ?>" alt="Avatar">
+        <img src="<?= $utilizator['poza_profil'] ? htmlspecialchars($utilizator['poza_profil']) : 'assets/images/default-avatar.svg' ?>" alt="Avatar">
         <label for="poza">Actualizează poza de profil</label>
         <input type="file" id="poza" name="poza" accept="image/*" class="hidden-file-input">
       </div>
