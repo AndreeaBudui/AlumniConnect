@@ -67,7 +67,7 @@ function safe_value($array, $key) {
     <form action="salveaza_profil.php" method="POST" enctype="multipart/form-data" class="formular-inregistrare">
 
       <div class="profil-avatar">
-        <img src="<?= $utilizator['poza_profil'] ? htmlspecialchars($utilizator['poza_profil']) : 'default-avatar.jpg' ?>" alt="Avatar">
+        <img src="<?= $utilizator['poza_profil'] ? htmlspecialchars($utilizator['poza_profil']) : 'assets/images/default-avatar.jpg' ?>" alt="Avatar">
         <label for="poza">Actualizează poza de profil</label>
         <input type="file" id="poza" name="poza" accept="image/*" class="hidden-file-input">
       </div>

@@ -124,7 +124,7 @@ foreach ($intrebari as $i) {
       <div class="forum-alumni-comentarii">
         <?php foreach ($comentarii_pe_intrebare[$intrebare['id_intrebare']] as $c): ?>
           <div class="comentariu-box">
-            <img src="<?= $c['poza_profil'] ?: 'default-avatar.jpg' ?>" alt="avatar" class="comentariu-avatar">
+            <img src="<?= $c['poza_profil'] ?: 'assets/images/default-avatar.jpg' ?>" alt="avatar" class="comentariu-avatar">
             <div class="comentariu-content">
               <strong><?= htmlspecialchars($c['nume']) ?></strong>
               <p><?= nl2br(htmlspecialchars($c['continutcomentariu'])) ?></p>
