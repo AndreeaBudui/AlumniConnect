@@ -52,7 +52,7 @@ $comentarii = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <h3>Comentarii</h3>
     <?php foreach ($comentarii as $c): ?>
       <div class="comentariu-box">
-        <img src="<?= $c['poza_profil'] ?: 'default-avatar.jpg' ?>" alt="Avatar" class="comentariu-avatar">
+        <img src="<?= $c['poza_profil'] ?: 'assets/images/default-avatar.jpg' ?>" alt="Avatar" class="comentariu-avatar">
         <div class="comentariu-content">
           <strong><?= htmlspecialchars($c['nume']) ?></strong>
           <p><?= nl2br(htmlspecialchars($c['continutComentariu'])) ?></p>

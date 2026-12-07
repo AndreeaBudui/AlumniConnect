@@ -27,7 +27,7 @@ if (isset($_SESSION['utilizator_id'])) {
 <header class="site-header">
   <div class="container nav-container">
     <a href="index.html" class="logo-link">
-      <img src="logo.png" alt="Logo" class="logo-img">
+      <img src="assets/images/logo.png" alt="Logo" class="logo-img">
       <span class="logo-title">
         <span class="bold-part">Alumni</span><span class="light-part">Connect</span>
       </span>

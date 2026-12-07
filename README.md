@@ -70,7 +70,7 @@ flowchart TD
    git clone https://github.com/AndreeaBudui/AlumniConnect.git
    ```
 
-2. Create a PostgreSQL database and import `LicentaMea.sql`.
+2. Create a PostgreSQL database and import `database/LicentaMea.sql`.
 
 3. Configure the database connection in `bazaDeDate.php` using your local credentials.
 
